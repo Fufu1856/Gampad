@@ -10,7 +10,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Extraire les sources Android
-        run: unzip -o virtualpad-source.zip -d .
+        run: unzip -o virtualpad-source-fixed.zip -d .
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
